@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, Check, ChevronDown, Command, FileText, Layers3, Menu, Play, Search, Sparkles, StickyNote, Workflow } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, BookOpen, Check, ChevronDown, Command, FileText, Layers3, Menu, Play, Search, Sparkles, StickyNote, Workflow } from 'lucide-react'
 
 const capabilities = [
   { icon: StickyNote, title: 'Notes that stay in flow', copy: 'Capture a thought, shape it into a plan, and keep every detail close to the work.' },
@@ -50,14 +50,18 @@ export default function Page() {
           <p className="hero-copy">Notes, projects, learning and AI — all in one place to<br className="desktop-break" /> help you think, build and achieve more.</p>
           <div className="hero-actions"><a className="button button-light" href="#get-started">Get Started Free <ArrowRight size={17} /></a><a className="button button-ghost" href="#product">Explore Notevoro <Play size={15} /></a></div>
         </div>
-        <div className="trusted"><span className="trusted-line" /><p>Made for people who make things</p><span className="trusted-line" /></div>
-        <div className="community" aria-label="A workspace for ambitious teams"><span>Independent thinkers</span><span>Creative teams</span><span>Curious learners</span><span>Builders everywhere</span></div>
-        <a className="scroll-cue" href="#product" aria-label="Scroll to product preview"><ArrowDown size={17} /></a>
+        <div className="trusted"><span className="trusted-line" /><p>Trusted by innovative teams worldwide</p><span className="trusted-line" /></div>
+        <div className="company-marquee" aria-label="OpenAI, NVIDIA, Cisco, Shopify, and Netomi">
+          <div className="company-track" aria-hidden="true">
+            <div className="company-set"><span className="company-openai"><Sparkles size={22} />OpenAI</span><span className="company-nvidia">◉ NVIDIA</span><span className="company-cisco">cisco<span className="cisco-bars"><i /><i /><i /><i /><i /></span></span><span className="company-shopify">shopify</span><span className="company-netomi">∞ netomi</span></div>
+            <div className="company-set"><span className="company-openai"><Sparkles size={22} />OpenAI</span><span className="company-nvidia">◉ NVIDIA</span><span className="company-cisco">cisco<span className="cisco-bars"><i /><i /><i /><i /><i /></span></span><span className="company-shopify">shopify</span><span className="company-netomi">∞ netomi</span></div>
+          </div>
+        </div>
+        <div className="hero-preview"><DashboardPreview /></div>
       </section>
 
       <section className="product-section section-wrap" id="product">
         <div className="section-heading"><div><p className="kicker">ONE SPACE. MORE POSSIBLE.</p><h2>Your ideas deserve<br />room to <span>become.</span></h2></div><p className="section-intro">A beautifully connected home for the work in progress — and the ideas that haven&apos;t found their shape yet.</p></div>
-        <DashboardPreview />
         <div className="preview-caption"><span><span className="live-dot" /> Your workspace, at a glance</span><span>Everything in its right place <ArrowUpRight size={15} /></span></div>
       </section>
 
