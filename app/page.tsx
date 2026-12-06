@@ -1,6 +1,19 @@
 import Image from 'next/image'
 import { ArrowRight, ArrowUpRight, BookOpen, Check, ChevronDown, Command, FileText, Layers3, Menu, Play, Search, Sparkles, StickyNote, Workflow } from 'lucide-react'
 
+const companies = [
+  { name: 'OpenAI', logo: 'https://thesvg.org/icons/openai/wordmark-dark.svg' },
+  { name: 'NVIDIA', logo: 'https://thesvg.org/icons/nvidia/wordmark-dark.svg' },
+  { name: 'Cisco', logo: 'https://thesvg.org/icons/cisco/light.svg' },
+  { name: 'Shopify', logo: 'https://thesvg.org/icons/shopify/wordmark-dark.svg' },
+  { name: 'Google', logo: 'https://thesvg.org/icons/google/wordmark.svg' },
+  { name: 'Microsoft', logo: 'https://thesvg.org/icons/microsoft/default.svg' },
+  { name: 'Adobe', logo: 'https://thesvg.org/icons/adobe/default.svg' },
+  { name: 'Slack', logo: 'https://thesvg.org/icons/slack/wordmark.svg' },
+  { name: 'Figma', logo: 'https://thesvg.org/icons/figma/default.svg' },
+  { name: 'Notion', logo: 'https://thesvg.org/icons/notion/wordmark.svg' },
+]
+
 const capabilities = [
   { icon: StickyNote, title: 'Notes that stay in flow', copy: 'Capture a thought, shape it into a plan, and keep every detail close to the work.' },
   { icon: Layers3, title: 'Projects with momentum', copy: 'Bring tasks, files, and conversations into one calm, connected workspace.' },
@@ -45,16 +58,22 @@ export default function Page() {
 
       <section className="hero" id="top">
         <div className="hero-content">
-          <div className="eyebrow"><Sparkles size={15} /><span>The AI-native workspace</span></div>
           <h1>Build. Learn. Create.<br /><span>All in One Workspace.</span></h1>
           <p className="hero-copy">Notes, projects, learning and AI — all in one place to<br className="desktop-break" /> help you think, build and achieve more.</p>
           <div className="hero-actions"><a className="button button-light" href="#get-started">Get Started Free <ArrowRight size={17} /></a><a className="button button-ghost" href="#product">Explore Notevoro <Play size={15} /></a></div>
         </div>
         <div className="trusted"><span className="trusted-line" /><p>Trusted by innovative teams worldwide</p><span className="trusted-line" /></div>
-        <div className="company-marquee" aria-label="OpenAI, NVIDIA, Cisco, Shopify, and Netomi">
+        <div className="company-marquee" role="img" aria-label="Company logos: OpenAI, NVIDIA, Cisco, Shopify, Google, Microsoft, Adobe, Slack, Figma, and Notion">
           <div className="company-track" aria-hidden="true">
-            <div className="company-set"><span className="company-openai"><Sparkles size={22} />OpenAI</span><span className="company-nvidia">◉ NVIDIA</span><span className="company-cisco">cisco<span className="cisco-bars"><i /><i /><i /><i /><i /></span></span><span className="company-shopify">shopify</span><span className="company-netomi">∞ netomi</span></div>
-            <div className="company-set"><span className="company-openai"><Sparkles size={22} />OpenAI</span><span className="company-nvidia">◉ NVIDIA</span><span className="company-cisco">cisco<span className="cisco-bars"><i /><i /><i /><i /><i /></span></span><span className="company-shopify">shopify</span><span className="company-netomi">∞ netomi</span></div>
+            {[0, 1].map((set) => (
+              <div className="company-set" key={set}>
+                {companies.map((company) => (
+                  <span className="company-brand" key={company.name}>
+                    <Image className="company-logo" src={company.logo} alt="" width={150} height={32} unoptimized style={{ width: 'auto', height: 'auto' }} />
+                  </span>
+                ))}
+              </div>
+            ))}
           </div>
         </div>
         <div className="hero-preview"><DashboardPreview /></div>
