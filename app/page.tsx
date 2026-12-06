@@ -2,16 +2,16 @@ import Image from 'next/image'
 import { ArrowRight, ArrowUpRight, BookOpen, Check, ChevronDown, Command, FileText, Layers3, Menu, Search, Sparkles, StickyNote, Workflow } from 'lucide-react'
 
 const companies = [
-  { name: 'OpenAI', logo: 'https://thesvg.org/icons/openai/dark.svg' },
-  { name: 'NVIDIA', logo: 'https://thesvg.org/icons/nvidia/light.svg' },
-  { name: 'Shopify', logo: 'https://thesvg.org/icons/shopify/default.svg' },
-  { name: 'Google', logo: 'https://thesvg.org/icons/google/default.svg' },
-  { name: 'Microsoft', logo: 'https://thesvg.org/icons/microsoft/default.svg' },
-  { name: 'Adobe', logo: 'https://thesvg.org/icons/adobe/default.svg' },
-  { name: 'Slack', logo: 'https://thesvg.org/icons/slack/default.svg' },
-  { name: 'Figma', logo: 'https://thesvg.org/icons/figma/default.svg' },
-  { name: 'Dropbox', logo: 'https://thesvg.org/icons/dropbox/default.svg' },
-  { name: 'Spotify', logo: 'https://thesvg.org/icons/spotify/default.svg' },
+  { name: 'OpenAI', logo: 'https://thesvg.org/icons/openai/wordmark-dark.svg' },
+  { name: 'NVIDIA', logo: 'https://thesvg.org/icons/nvidia/wordmark-dark.svg' },
+  { name: 'Cisco', logo: 'https://thesvg.org/icons/cisco/dark.svg' },
+  { name: 'Shopify', logo: 'https://thesvg.org/icons/shopify/wordmark-dark.svg' },
+  { name: 'Google', logo: 'https://thesvg.org/icons/google/wordmark.svg' },
+  { name: 'Microsoft', logo: 'https://thesvg.org/icons/microsoft/wordmark.svg' },
+  { name: 'Slack', logo: 'https://thesvg.org/icons/slack/wordmark.svg' },
+  { name: 'Figma', logo: 'https://thesvg.org/icons/figma/wordmark.svg' },
+  { name: 'Dropbox', logo: 'https://thesvg.org/icons/dropbox/wordmark-dark.svg' },
+  { name: 'Spotify', logo: 'https://thesvg.org/icons/spotify/wordmark.svg' },
 ]
 
 const capabilities = [
@@ -61,13 +61,13 @@ export default function Page() {
           <h1>Build. Learn. Create.<br /><span>All in One Workspace.</span></h1>
           <p className="hero-copy">Notes, projects, learning and AI — all in one place to<br className="desktop-break" /> help you think, build and achieve more.</p>
         </div>
-        <div className="company-marquee" role="img" aria-label="Company logos: OpenAI, NVIDIA, Shopify, Google, Microsoft, Adobe, Slack, Figma, Dropbox, and Spotify">
+        <div className="company-marquee" role="img" aria-label="Company logos: OpenAI, NVIDIA, Cisco, Shopify, Google, Microsoft, Slack, Figma, Dropbox, and Spotify">
           <div className="company-track" aria-hidden="true">
             {[0, 1].map((set) => (
               <div className="company-set" key={set}>
                 {companies.map((company) => (
                   <span className="company-brand" key={company.name}>
-                    <Image className="company-logo" src={company.logo} alt="" width={44} height={44} unoptimized />
+                    <Image className="company-logo" src={company.logo} alt="" width={180} height={42} unoptimized />
                   </span>
                 ))}
               </div>
