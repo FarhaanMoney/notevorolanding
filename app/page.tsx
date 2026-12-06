@@ -67,8 +67,7 @@ export default function Page() {
               <div className="company-set" key={set}>
                 {companies.map((company) => (
                   <span className="company-brand" key={company.name}>
-                    <Image className="company-logo" src={company.logo} alt="" width={24} height={24} unoptimized />
-                    <span className="company-name">{company.name}</span>
+                    <Image className="company-logo" src={company.logo} alt="" width={44} height={44} unoptimized />
                   </span>
                 ))}
               </div>
